@@ -1,21 +1,21 @@
 {
-  "time": "2026-12-05 00:27:11",
+  "time": "2026-12-05 23:41:28",
   "source_count": 9,
   "merged": 55,
   "per_source": {
     "bestfan_cctv": {
       "status": "ok",
-      "channels": 178,
+      "channels": 159,
       "consecutive_timeouts": 0
     },
     "bestfan_province": {
       "status": "ok",
-      "channels": 223,
+      "channels": 202,
       "consecutive_timeouts": 0
     },
     "bestfan_cn_pay": {
       "status": "ok",
-      "channels": 7,
+      "channels": 3,
       "consecutive_timeouts": 0
     },
     "iptv_org_cn": {
@@ -25,7 +25,7 @@
     },
     "ChinaIPTV": {
       "status": "ok",
-      "channels": 50,
+      "channels": 49,
       "consecutive_timeouts": 0
     },
     "vamoschuck": {
@@ -45,7 +45,7 @@
     },
     "zilong_btv": {
       "status": "ok",
-      "channels": 544,
+      "channels": 547,
       "consecutive_timeouts": 0
     }
   }
