@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-16 23:41:39",
+  "time": "2026-12-17 21:41:46",
   "source_count": 9,
   "merged": 55,
   "per_source": {
     "bestfan_cctv": {
       "status": "ok",
-      "channels": 156,
+      "channels": 183,
       "consecutive_timeouts": 0
     },
     "bestfan_province": {
       "status": "ok",
-      "channels": 257,
+      "channels": 290,
       "consecutive_timeouts": 0
     },
     "bestfan_cn_pay": {
@@ -45,7 +45,7 @@
     },
     "zilong_btv": {
       "status": "ok",
-      "channels": 544,
+      "channels": 557,
       "consecutive_timeouts": 0
     }
   }
