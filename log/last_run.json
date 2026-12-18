@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-17 21:41:46",
+  "time": "2026-12-18 21:29:51",
   "source_count": 9,
   "merged": 55,
   "per_source": {
@@ -45,7 +45,7 @@
     },
     "zilong_btv": {
       "status": "ok",
-      "channels": 557,
+      "channels": 558,
       "consecutive_timeouts": 0
     }
   }
