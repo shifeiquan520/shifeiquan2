@@ -1,7 +1,7 @@
 {
-  "time": "2026-12-18 21:29:51",
+  "time": "2026-12-19 20:47:05",
   "source_count": 9,
-  "merged": 55,
+  "merged": 56,
   "per_source": {
     "bestfan_cctv": {
       "status": "ok",
@@ -45,7 +45,7 @@
     },
     "zilong_btv": {
       "status": "ok",
-      "channels": 558,
+      "channels": 559,
       "consecutive_timeouts": 0
     }
   }
